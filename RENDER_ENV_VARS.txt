@@ -1,0 +1,19 @@
+Copy and paste these environment variables into Render:
+
+PORT=10000
+NODE_ENV=production
+MONGODB_URI=(paste your MongoDB connection string here)
+JWT_SECRET=al-Fu58iNEZNDIPpK4a1c340k9va1jeoTwCVbgaoqNanm2
+FRONTEND_URL=https://placeholder.vercel.app
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=MJ278031@students.cavendish.ac.ug
+ADMIN_EMAIL=MJ278031@students.cavendish.ac.ug
+SMTP_PASS=(optional - leave empty or add Gmail app password)
+
+Instructions:
+1. Go to Render dashboard → Your service → Environment
+2. Add each variable one by one
+3. Replace MONGODB_URI with your actual connection string
+4. Update FRONTEND_URL after deploying to Vercel

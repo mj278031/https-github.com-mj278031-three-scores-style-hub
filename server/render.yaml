@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: tiny-step-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+    # Add these environment variables in Render dashboard:
+    # MONGODB_URI, JWT_SECRET, FRONTEND_URL, SMTP_*, ADMIN_EMAIL, STRIPE_*

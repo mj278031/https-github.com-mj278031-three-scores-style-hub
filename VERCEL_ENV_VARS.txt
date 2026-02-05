@@ -1,0 +1,10 @@
+Copy and paste this environment variable into Vercel:
+
+VITE_API_URL=https://your-backend.onrender.com/api
+
+Instructions:
+1. Go to Vercel dashboard → Your project → Settings → Environment Variables
+2. Add new variable:
+   - Key: VITE_API_URL
+   - Value: https://your-backend.onrender.com/api
+     (Replace "your-backend" with your actual Render backend URL)
